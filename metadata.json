@@ -1,0 +1,6 @@
+{
+  "name": "Precision Markets",
+  "description": "An interactive, real-time markets explorer dashboard inspired by TradingView, featuring indexes, market movers, crypto rankings, and earnings calendars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "IBM Plex Sans", sans-serif;
+  
+  --color-surface-gray: #F0F3FA;
+  --color-border-subtle: #E0E3EB;
+  --color-action-blue: #2962FF;
+  --color-market-up: #089981;
+  --color-market-down: #F23645;
+  --color-on-surface: #171b26;
+  --color-on-surface-variant: #434656;
+}
+
+/* Custom CSS Helpers */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body {
+  background-color: #ffffff;
+  color: #171b26;
+  font-family: "Inter", sans-serif;
+}
+
+/* Utility to ensure tabular alignment for numbers */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
